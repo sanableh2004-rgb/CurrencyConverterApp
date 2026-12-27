@@ -1,0 +1,32 @@
+[
+  {
+    "Code": "USD",
+    "NameAr": "دولار أمريكي",
+    "RateToUsd": 1.0
+  },
+  {
+    "Code": "ILS",
+    "NameAr": "شيكل",
+    "RateToUsd": 3.2839
+  },
+  {
+    "Code": "JOD",
+    "NameAr": "دينار أردني",
+    "RateToUsd": 0.709
+  },
+  {
+    "Code": "EGP",
+    "NameAr": "جنيه مصري",
+    "RateToUsd": 53.78
+  },
+  {
+    "Code": "KWD",
+    "NameAr": "دينار كويتي",
+    "RateToUsd": 0.3141
+  },
+  {
+    "Code": "TRY",
+    "NameAr": "ليرة تركية",
+    "RateToUsd": 50.97
+  }
+]
